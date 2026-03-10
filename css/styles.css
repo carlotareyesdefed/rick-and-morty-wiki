@@ -71,15 +71,17 @@ body {
    ========================= */
 
 .grid {
-  display: flex;
-  gap: 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
 }
 
 .card {
-  background: white;
+  background: #1b1b1b;
   width: 250px;
   padding: 15px;
-  border-radius: 8px;
+  border-radius: 10px;
 }
 
 .card img {
