@@ -147,15 +147,38 @@ body {
    ========================= */
 
 .site-footer {
-  background: #222;
-  color: white;
+  background: #1b1b1b;
+  color: #00ff99;
   text-align: center;
-  padding: 15px;
-  margin-top: 40px;
+  padding: 2rem 1rem;
+  margin-top: 60px;
+  box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.4);
+  font-size: 0.9rem;
 }
 
-.site-footer a {
-  color: white;
+.site-footer__links {
+  margin-bottom: 1rem;
+}
+
+.footer-icon {
+  width: 60px;
+  height: auto;
   margin: 0 10px;
+  transition: transform 0.3s, filter 0.3s;
+}
+
+.footer-icon:hover {
+  transform: scale(1.2);
+  filter: drop-shadow(0 0 5px #00ff99);
+}
+
+.site-footer__text a {
+  color: #00ff99;
   text-decoration: none;
+  transition: color 0.3s, text-shadow 0.3s;
+}
+
+.site-footer__text a:hover {
+  color: #ffffff;
+  text-shadow: 0 0 5px #00ff99;
 }
