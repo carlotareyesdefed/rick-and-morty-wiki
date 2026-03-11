@@ -191,7 +191,7 @@ body {
   margin: 40px auto;
 }
 
-.detail__img{
+.detail__img {
   width: 320px;
   border-radius: 10px;
   object-fit: cover;
@@ -201,17 +201,31 @@ body {
   max-width: 600px;
 }
 
-.detail__title{
+.detail__title {
   font-size: 2rem;
   margin-bottom: 15px;
 }
 
-.detail__desc{
+.detail__desc {
   line-height: 1.7;
   margin-bottom: 15px;
 }
 
+.detail__facts {
+  padding: 18px 20px;
+  margin: 25px 0;
+  background-color: rgba(154, 172, 173, 0.82);
+  border-left: 4px solid #00ff9c;
+  border-radius: 6px;
+}
 
+.detail__facts li {
+  margin-bottom: 4px;
+}
+
+.detail__facts li:last-child {
+  margin-bottom: 0;
+}
 
 
 
