@@ -265,14 +265,38 @@ body {
 .form__input,
 .form__select,
 .form__textarea {
-  padding: 0.75rem;       
-  border-radius: 0.375rem; 
-  border: 0.125rem solid #00b5cc; 
+  padding: 0.75rem;
+  border-radius: 0.375rem;
+  border: 0.125rem solid #00b5cc;
   background-color: #0d1a33;
   color: #e0f7fa;
-  font-size: 1rem;         
+  font-size: 1rem;
   transition: border 0.3s, box-shadow 0.3s;
 }
+
+.form__fieldset {
+  border: 2px solid #00b5cc;
+  border-radius: 6px;
+  padding: 15px 20px;
+  margin-bottom: 20px;
+}
+
+.form__legend {
+  font-weight: 600;
+}
+
+.form__radio {
+  align-items: center;
+  margin-right: 1.25rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.form__radio input[type="radio"] {
+  margin-right: 6px;
+  accent-color: #00ff9c;
+}
+
 
 /* =========================
    SOBRE NOSOTROS
