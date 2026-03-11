@@ -19,7 +19,7 @@ body {
 .container {
   width: 80%;
   margin: 30px auto;
-  padding-bottom: 120px;
+  padding-bottom: 180px;
 }
 
 /* =========================
@@ -328,6 +328,49 @@ body {
 
 .about__list li {
   margin-bottom: 6px;
+}
+
+.team {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  justify-content: center;
+}
+
+.team__member {
+  width: 250px;
+}
+
+.team__member {
+  background: #1b1b1b;
+  padding: 1.2rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+  text-align: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.team__member:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.7);
+}
+
+.team__name {
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: #00ff99;
+  margin-bottom: 5px;
+}
+
+.team__role {
+  font-size: 0.9rem;
+  color: #aaaaaa;
+  margin-bottom: 8px;
+}
+
+.team__desc {
+  font-size: 0.85rem;
+  color: #c82d2d;
 }
 
 /* =========================
