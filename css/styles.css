@@ -345,14 +345,14 @@ body {
   background: #1b1b1b;
   padding: 1.2rem;
   border-radius: 10px;
-  box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
   text-align: center;
   transition: transform 0.3s, box-shadow 0.3s;
 }
 
 .team__member:hover {
   transform: translateY(-5px);
-  box-shadow: 0 8px 20px rgba(0,0,0,0.7);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.7);
 }
 
 .team__name {
@@ -369,6 +369,8 @@ body {
 }
 
 .team__desc {
+  padding: 10px;
+  text-align: center;
   font-size: 0.85rem;
   color: #c82d2d;
 }
