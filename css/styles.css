@@ -302,13 +302,32 @@ body {
    SOBRE NOSOTROS
    ========================= */
 
-.about p {
-  margin: 10px 0;
+.about {
+  max-width: 900px;
+  margin: 0 auto;
+  line-height: 1.6;
 }
 
-.about ul {
-  margin-left: 20px;
+.about__subtitle {
+  font-size: 1.4rem;
+  color: #00ff99;
+  margin-top: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.about__text {
+  margin-bottom: 1rem;
+  color: #cccccc;
+}
+
+.about__list {
   margin-top: 10px;
+  margin-left: 20px;
+  color: #dddddd;
+}
+
+.about__list li {
+  margin-bottom: 6px;
 }
 
 /* =========================
