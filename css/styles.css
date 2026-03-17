@@ -33,7 +33,8 @@ body {
 
   display: flex;
   justify-content: space-between;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+  border-bottom: 1px solid #00ff99;
+  box-shadow: 0 0 10px #00ff99;
 }
 
 .brand {
@@ -249,6 +250,8 @@ body {
   background-size: cover;
   background-position: center;
   color: #e0f7fa;
+  border: 1px solid #00ff9c;
+  box-shadow: 0 0 10px rgba(0, 255, 156, 0.3);
 }
 
 .form__field {
@@ -286,8 +289,10 @@ body {
 }
 
 .form__radio {
+  display: flex;
   align-items: center;
-  margin-right: 1.25rem;
+  gap: 5px;
+  margin-bottom: 5px;
   font-weight: 500;
   cursor: pointer;
 }
@@ -296,7 +301,6 @@ body {
   margin-right: 6px;
   accent-color: #00ff9c;
 }
-
 
 /* =========================
    SOBRE NOSOTROS
