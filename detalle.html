@@ -24,23 +24,29 @@
   </header>
 
   <main class="container">
-    <article class="detail">
-      <img class="detail__img" id="imagen" src="" alt="" />
+    <section class="detail">
+      <button id="btn-ficha" class="btn-ficha">Mostrar ficha</button>
 
-      <div class="detail__content">
-        <h1 class="detail__title" id="titulo"></h1>
+      <div class="detail__wrapper">
 
-        <p class="detail__desc" id="desc1"></p>
-        <p class="detail__desc" id="desc2"></p>
+        <div class="detail__img-container">
+          <img id="imagen" class="detail__img" src="" alt="">
+        </div>
 
-        <ul class="detail__facts" id="facts"></ul>
+        <div class="detail__card" id="ficha">
+          <h1 class="detail__title" id="titulo"></h1>
 
+          <div class="detail__text">
+            <p id="desc1"></p>
+            <p id="desc2"></p>
+          </div>
 
-        <a class="btn" href="contribuir.html">Proponer mejora</a>
+          <ul class="detail__facts" id="facts"></ul>
+        </div>
+
       </div>
 
-
-    </article>
+    </section>
   </main>
 
   <footer class="site-footer">
