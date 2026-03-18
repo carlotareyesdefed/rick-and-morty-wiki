@@ -140,3 +140,16 @@ if (elementoEncontrado) {
     }
   }
 }
+
+const botonFicha = document.getElementById("btn-ficha");
+const ficha = document.getElementById("ficha");
+
+botonFicha.addEventListener("click", function () {
+  if (ficha.classList.contains("oculto")) {
+    ficha.classList.remove("oculto");
+    botonFicha.textContent = "Ocultar ficha";
+  } else {
+    ficha.classList.add("oculto");
+    botonFicha.textContent = "Mostrar ficha";
+  }
+});
