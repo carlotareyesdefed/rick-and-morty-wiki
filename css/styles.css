@@ -189,7 +189,8 @@ body {
   margin: 0.2rem 0;
 }
 
-.btn, .btn-detalle {
+.btn,
+.btn-detalle {
   display: inline-block;
   margin-top: auto;
   align-self: center;
@@ -231,56 +232,85 @@ body {
 /* =========================
    DETALLE
    ========================= */
-
 .detail {
+  text-align: center;
+}
+
+.btn-ficha {
+  margin-bottom: 20px;
+  padding: 10px 20px;
+  font-family: "Orbitron", sans-serif;
+  background: #00ff99;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.btn-ficha:hover {
+  background: #ffffff;
+  box-shadow: 0 0 10px #00ff99;
+}
+
+.detail__wrapper {
   display: flex;
-  gap: 50px;
+  gap: 40px;
   justify-content: center;
-  align-items: center;
-  margin: 40px auto;
+  align-items: flex-start;
+}
+
+.detail__img-container {
+  background: #1b1b1b;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0, 255, 153, 0.3);
 }
 
 .detail__img {
-  width: 22rem;
-  border-radius: 10px;
-  object-fit: cover;
+  width: 250px;
+  max-height: 400px;
+  object-fit: contain;
 }
 
-.detail__content {
-  max-width: 800px;
+.detail__card {
+  background: #1b1b1b;
+  padding: 25px;
+  border-radius: 10px;
+  max-width: 500px;
+  text-align: left;
+  border: 1px solid #00ff99;
+  box-shadow: 0 0 15px rgba(0, 255, 153, 0.2);
 }
 
 .detail__title {
-  font-size: 2rem;
-  color: #00ff9c;
-  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+  font-family: 'Courier New', Courier, monospace;
+  color: #00ff99;
   margin-bottom: 15px;
-  font-family: 'Orbitron', sans-serif;
 }
 
-.detail__desc {
-  font-size: 1.1rem;
-  line-height: 1.7;
+.detail__text p {
+  margin-bottom: 10px;
   color: #c4f3f9;
-  margin-bottom: 15px;
-  text-align: justify;
+  line-height: 1.6;
 }
 
 .detail__facts {
-  padding: 18px 20px;
-  margin: 25px 0;
-  background-color: rgba(154, 172, 173, 0.82);
-  border-left: 4px solid #00ff9c;
-  border-radius: 6px;
+  margin-top: 15px;
+  padding-left: 20px;
+}
+
+.detail__facts strong {
+  color: #00ff99;
 }
 
 .detail__facts li {
-  margin-bottom: 4px;
+  margin-bottom: 5px;
+  color: #c4f3f9;
 }
 
-.detail__facts li:last-child {
-  margin-bottom: 0;
+.detail__facts li::marker {
+  color: #00ff99;
 }
+
 
 /* =========================
    CONTRIBUIR (formulario)
