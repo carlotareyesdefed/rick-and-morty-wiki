@@ -67,7 +67,7 @@ const elementos = [
   {
     id: "3",
     nombre: "Pickle Rick",
-    imagen: "img/rickDetalle.png",
+    imagen: "img/pickleRickDetalle.png",
     descripcion1:
       "'Pickle Rick' es uno de los episodios más icónicos de la serie, en el que Rick se transforma a sí mismo en un pepinillo para evitar ir a terapia familiar. Lo que comienza como una simple excusa se convierte en una violenta y absurda aventura llena de acción.",
     descripcion2:
@@ -81,7 +81,7 @@ const elementos = [
   {
     id: "4",
     nombre: "Portal Gun",
-    imagen: "img/rickDetalle.png",
+    imagen: "img/portalGunDetalle.png",
     descripcion1:
       "La Portal Gun es uno de los inventos más importantes de Rick Sanchez. Este dispositivo permite abrir portales interdimensionales que conectan distintos puntos del espacio y realidades alternativas.",
     descripcion2:
@@ -95,7 +95,7 @@ const elementos = [
   {
     id: "5",
     nombre: "Citadel of Ricks",
-    imagen: "img/rickDetalle.png",
+    imagen: "img/ciudadelaDetalle.png",
     descripcion1:
       "  La Citadel of Ricks es una enorme estructura interdimensional habitada por múltiples versiones de Rick y Morty provenientes de diferentes realidades. Funciona como una sociedad organizada dentro del multiverso.",
     descripcion2:
