@@ -145,11 +145,11 @@ const botonFicha = document.getElementById("btn-ficha");
 const ficha = document.getElementById("ficha");
 
 botonFicha.addEventListener("click", function () {
-  if (ficha.classList.contains("oculto")) {
-    ficha.classList.remove("oculto");
+  if (ficha.style.display == "none") {
+    ficha.style.display = "block";
     botonFicha.textContent = "Ocultar ficha";
   } else {
-    ficha.classList.add("oculto");
+    ficha.style.display = "none";
     botonFicha.textContent = "Mostrar ficha";
   }
 });

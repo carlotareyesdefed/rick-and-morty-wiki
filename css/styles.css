@@ -311,6 +311,9 @@ body {
   color: #00ff99;
 }
 
+#ficha {
+  display: none;
+}
 
 /* =========================
    CONTRIBUIR (formulario)
