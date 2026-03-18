@@ -1,21 +1,26 @@
 const favButtons = document.querySelectorAll(".fav-btn");
 
-favButtons.forEach(btn => {
+const textoFavsCards = document.createElement("p");
+textoFavsCards.textContent = "Tarjetas favoritas: 0";
 
+const container = document.querySelector(".container");
+container.prepend(textoFavsCards);
+
+favButtons.forEach((btn) => {
   btn.addEventListener("click", function () {
-
     const tarjeta = btn.closest(".card");
-   
+
     if (btn.classList.contains("fav-btn--active")) {
-      // quitar favorito
       btn.classList.remove("fav-btn--active");
       tarjeta.classList.remove("card--fav");
-      btn.innerHTML = '☆  <span>Añadir</span>';
+      btn.innerHTML = "☆ Añadir";
     } else {
-      // añadir favorito
       btn.classList.add("fav-btn--active");
       tarjeta.classList.add("card--fav");
-      btn.innerHTML = '★ <span>Guardado</span>';
+      btn.innerHTML = "★ Guardado";
     }
+
+    const favCards = document.querySelectorAll(".card--fav");
+    textoFavsCards.textContent = "Tarjetas favoritas: " + favCards.length;
   });
 });
