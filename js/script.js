@@ -4,8 +4,10 @@ const textoFavsCards = document.createElement("p");
 textoFavsCards.classList.add("contador-favs");
 textoFavsCards.textContent = "Tarjetas favoritas: 0";
 
-const container = document.querySelector(".container");
-container.prepend(textoFavsCards);
+if (document.body.id == "home") {
+  const container = document.querySelector(".container");
+  container.prepend(textoFavsCards);
+}
 
 favButtons.forEach((btn) => {
   btn.addEventListener("click", function () {
