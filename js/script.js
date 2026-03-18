@@ -1,6 +1,7 @@
 const favButtons = document.querySelectorAll(".fav-btn");
 
 const textoFavsCards = document.createElement("p");
+textoFavsCards.classList.add("contador-favs");
 textoFavsCards.textContent = "Tarjetas favoritas: 0";
 
 const container = document.querySelector(".container");
