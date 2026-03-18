@@ -25,3 +25,105 @@ favButtons.forEach((btn) => {
     textoFavsCards.textContent = "Tarjetas favoritas: " + favCards.length;
   });
 });
+
+const botonesDetalle = document.querySelectorAll(".btn-detalle");
+
+botonesDetalle.forEach((boton) => {
+  boton.addEventListener("click", () => {
+    const idElemento = boton.dataset.id;
+    window.location.href = `detalle.html?id=${idElemento}`;
+  });
+});
+
+const elementos = [
+  {
+    id: "1",
+    nombre: "Rick Sanchez",
+    imagen: "img/rickDetalle.png",
+    descripcion1:
+      "Rick Sanchez es un científico brillante pero extremadamente irresponsable. Es el abuelo de Morty y el creador de múltiples inventos capaces de viajar entre dimensiones. Su inteligencia casi infinita lo convierte en uno de los personajes más importantes del multiverso, aunque su comportamiento caótico suele causar problemas en cada aventura.",
+    descripcion2:
+      "Vive con la familia Smith y arrastra a Morty en aventuras peligrosas a través de universos paralelos, planetas extraños y realidades alternativas.",
+    categoria: "Personaje",
+    especie: "Humano",
+    estado: "Vivo",
+    extra: "Dimensión C-137",
+  },
+
+  {
+    id: "2",
+    nombre: "Morty Smith",
+    imagen: "img/rickDetalle.png",
+    descripcion1:
+      " Morty Smith es el nieto de Rick y su principal compañero de aventuras. A pesar de ser inseguro, nervioso y fácilmente influenciable, suele demostrar una gran humanidad y sentido moral frente a las decisiones extremas de su abuelo.",
+    descripcion2:
+      " A lo largo de sus viajes por el multiverso, Morty se enfrenta a situaciones peligrosas que lo obligan a madurar rápidamente. Aunque al principio depende de Rick, poco a poco desarrolla más independencia y criterio propio.",
+    categoria: "Personaje",
+    especie: "Humano",
+    estado: "Vivo",
+    extra: "Nieto de Rick",
+  },
+
+  {
+    id: "3",
+    nombre: "Pickle Rick",
+    imagen: "img/rickDetalle.png",
+    descripcion1:
+      "'Pickle Rick' es uno de los episodios más icónicos de la serie, en el que Rick se transforma a sí mismo en un pepinillo para evitar ir a terapia familiar. Lo que comienza como una simple excusa se convierte en una violenta y absurda aventura llena de acción.",
+    descripcion2:
+      "Durante el episodio, Rick utiliza su ingenio para sobrevivir en las alcantarillas, creando exoesqueletos improvisados y enfrentándose a múltiples enemigos, lo que demuestra su capacidad para adaptarse a cualquier situación.",
+    categoria: "Episodio",
+    temporada: "3",
+    episodio: "3",
+    frase: "I'mm a Pickle Rick!",
+  },
+
+  {
+    id: "4",
+    nombre: "Portal Gun",
+    imagen: "img/rickDetalle.png",
+    descripcion1:
+      "La Portal Gun es uno de los inventos más importantes de Rick Sanchez. Este dispositivo permite abrir portales interdimensionales que conectan distintos puntos del espacio y realidades alternativas.",
+    descripcion2:
+      " Gracias a la Portal Gun, Rick y Morty pueden viajar entre dimensiones, explorar universos paralelos y escapar de situaciones peligrosas. Es una herramienta clave en la mayoría de sus aventuras.",
+    categoria: "Objeto",
+    inventor: "Rick Sanchez",
+    funcion: "Viajar entre dimensiones",
+    portal: "Verde",
+  },
+
+  {
+    id: "5",
+    nombre: "Citadel of Ricks",
+    imagen: "img/rickDetalle.png",
+    descripcion1:
+      "  La Citadel of Ricks es una enorme estructura interdimensional habitada por múltiples versiones de Rick y Morty provenientes de diferentes realidades. Funciona como una sociedad organizada dentro del multiverso.",
+    descripcion2:
+      " En la Ciudadela existen sistemas políticos, económicos y sociales propios, lo que refleja una versión más estructurada (aunque igualmente caótica) del universo de Rick. Es un lugar clave para entender la escala del multiverso.",
+    categoria: "Lugar",
+    habitantes: "Ricks y Mortys",
+    gobierno: "Consejo de Ricks",
+  },
+];
+
+const parametros = new URLSearchParams(window.location.search);
+const idElemento = parametros.get("id");
+
+const elementoEncontrado = elementos.find(
+  (elemento) => elemento.id === idElemento,
+);
+
+if (elementoEncontrado) {
+  document.querySelector("#imagen").src = elementoEncontrado.imagen;
+  document.querySelector("#imagen").alt = elementoEncontrado.nombre;
+  document.querySelector("#titulo").textContent = elementoEncontrado.nombre;
+  document.querySelector("#desc1").textContent =
+    elementoEncontrado.descripcion1;
+  document.querySelector("#desc2").textContent =
+    elementoEncontrado.descripcion2;
+  document.querySelector("#categoria").textContent =
+    elementoEncontrado.categoria;
+  document.querySelector("#especie").textContent = elementoEncontrado.especie;
+  document.querySelector("#estado").textContent = elementoEncontrado.estado;
+  document.querySelector("#extra").textContent = elementoEncontrado.extra;
+}

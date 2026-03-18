@@ -189,7 +189,7 @@ body {
   margin: 0.2rem 0;
 }
 
-.btn {
+.btn, .btn-detalle {
   display: inline-block;
   margin-top: auto;
   align-self: center;
