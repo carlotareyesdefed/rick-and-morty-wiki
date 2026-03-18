@@ -144,6 +144,23 @@ body {
 
   color: white;
   cursor: pointer;
+
+  transition: all 0.3s;
+}
+
+.fav-btn:hover {
+  background: #00ff99;
+  color: #1b1b1b;
+}
+
+.fav-btn--active {
+  background: #00ff99;
+  color: #1b1b1b;
+}
+
+.card--fav {
+  border: 1px solid #00ff99;
+  box-shadow: 0 0 15px rgba(0, 255, 153, 0.5);
 }
 
 .card__img {
