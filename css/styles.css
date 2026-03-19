@@ -189,8 +189,7 @@ body {
   margin: 0.2rem 0;
 }
 
-.btn,
-.btn-detalle {
+.btn {
   display: inline-block;
   margin-top: auto;
   align-self: center;
@@ -202,7 +201,7 @@ body {
   border-radius: 5px;
   text-align: center;
   transition: background 0.3s, color 0.3s, box-shadow 0.3s;
-
+  cursor: pointer;
 }
 
 .btn:hover {
@@ -313,6 +312,11 @@ body {
 
 #ficha {
   display: none;
+}
+
+.detail__btn {
+  display: block;
+  margin: 20px auto 0;
 }
 
 /* =========================
