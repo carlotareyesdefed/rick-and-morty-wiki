@@ -362,6 +362,14 @@ body {
   transition: border 0.3s, box-shadow 0.3s;
 }
 
+.form__input:focus,
+.form__select:focus,
+.form__textarea:focus {
+  outline: none;
+  border: 2px solid #00ff9c;
+  box-shadow: 0 0 8px #00ff9c;
+}
+
 .form__fieldset {
   border: 2px solid #00b5cc;
   border-radius: 6px;
