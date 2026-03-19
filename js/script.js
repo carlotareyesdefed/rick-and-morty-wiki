@@ -77,17 +77,17 @@ const elementos = [
     Categoría: "Episodio",
     Temporada: "3",
     Episodio: "3",
-    Frase: "I'mm a Pickle Rick!",
+    Frase: "I'm a Pickle Rick!",
   },
 
   {
     id: "4",
-    nombre: "Portal Gun",
+    nombre: "Pistola de Portales",
     imagen: "img/portalGunDetalle.png",
     descripcion1:
-      "La Portal Gun es uno de los inventos más importantes de Rick Sanchez. Este dispositivo permite abrir portales interdimensionales que conectan distintos puntos del espacio y realidades alternativas.",
+      "El Arma de Portal es uno de los inventos más importantes de Rick Sanchez. Este dispositivo permite abrir portales interdimensionales que conectan distintos puntos del espacio y realidades alternativas.",
     descripcion2:
-      " Gracias a la Portal Gun, Rick y Morty pueden viajar entre dimensiones, explorar universos paralelos y escapar de situaciones peligrosas. Es una herramienta clave en la mayoría de sus aventuras.",
+      " Gracias a esta pistola, Rick y Morty pueden viajar entre dimensiones, explorar universos paralelos y escapar de situaciones peligrosas. Es una herramienta clave en la mayoría de sus aventuras.",
     Categoría: "Objeto",
     Inventor: "Rick Sanchez",
     Función: "Viajar entre dimensiones",
@@ -96,10 +96,10 @@ const elementos = [
 
   {
     id: "5",
-    nombre: "Citadel of Ricks",
+    nombre: "La Ciudadela",
     imagen: "img/ciudadelaDetalle.png",
     descripcion1:
-      "  La Citadel of Ricks es una enorme estructura interdimensional habitada por múltiples versiones de Rick y Morty provenientes de diferentes realidades. Funciona como una sociedad organizada dentro del multiverso.",
+      "  Es una enorme estructura interdimensional habitada por múltiples versiones de Rick y Morty provenientes de diferentes realidades. Funciona como una sociedad organizada dentro del multiverso.",
     descripcion2:
       " En la Ciudadela existen sistemas políticos, económicos y sociales propios, lo que refleja una versión más estructurada (aunque igualmente caótica) del universo de Rick. Es un lugar clave para entender la escala del multiverso.",
     Categoría: "Lugar",
