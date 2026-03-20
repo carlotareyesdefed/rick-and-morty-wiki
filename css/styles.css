@@ -472,6 +472,29 @@ body {
   color: #c82d2d;
 }
 
+.team__card {
+  position: relative;
+}
+
+.team__img {
+  width: 100%;
+}
+
+.team__info {
+  position: absolute;
+  top: 0;
+  left: 0;
+  opacity: 0;
+}
+
+.team__card:hover .team__img {
+  opacity: 0;
+}
+
+.team__card:hover .team__info {
+  opacity: 1;
+}
+
 /* =========================
    FOOTER
    ========================= */
