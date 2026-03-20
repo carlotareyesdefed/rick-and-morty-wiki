@@ -146,12 +146,22 @@ if (elementoEncontrado) {
 const botonFicha = document.getElementById("btn-ficha");
 const ficha = document.getElementById("ficha");
 
-botonFicha.addEventListener("click", function () {
-  if (ficha.style.display == "none") {
-    ficha.style.display = "block";
-    botonFicha.textContent = "Ocultar ficha";
-  } else {
-    ficha.style.display = "none";
-    botonFicha.textContent = "Mostrar ficha";
-  }
-});
+if (botonFicha) {
+  botonFicha.addEventListener("click", function () {
+    if (ficha.style.display == "none") {
+      ficha.style.display = "block";
+      botonFicha.textContent = "Ocultar ficha";
+    } else {
+      ficha.style.display = "none";
+      botonFicha.textContent = "Mostrar ficha";
+    }
+  });
+}
+
+const form = document.getElementById("miFormulario");
+
+if (form) {
+  form.addEventListener("submit", function (event) {
+    event.preventDefault();
+  });
+}
