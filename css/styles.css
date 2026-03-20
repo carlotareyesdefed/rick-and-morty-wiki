@@ -483,8 +483,14 @@ body {
 .team__info {
   position: absolute;
   top: 0;
-  left: 0;
   opacity: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  left: 5%;
+  width: 90%;
+  height: 100%;
 }
 
 .team__card:hover .team__img {
