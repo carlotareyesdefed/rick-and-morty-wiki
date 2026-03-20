@@ -418,13 +418,28 @@ body {
 }
 
 .about__list {
-  margin-top: 10px;
-  margin-left: 20px;
+  margin-top: 20px;
+  padding: 20px 25px;
+  background: #1b1b1b;
+  border-radius: 10px;
   color: #dddddd;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+  border-left: 4px solid #00ff99;
+  list-style: none;
 }
 
+
 .about__list li {
-  margin-bottom: 6px;
+  margin-bottom: 10px;
+  padding-left: 20px;
+  position: relative;
+}
+
+.about__list li::before {
+  content: "✦";
+  position: absolute;
+  left: 0;
+  color: #0a9f63;
 }
 
 .team {
