@@ -165,3 +165,48 @@ if (form) {
     event.preventDefault();
   });
 }
+
+async function obtenerPersonaje(nombreOId) {
+  let apiUrl = "";
+  if (isNaN(nombreOId)) {
+    apiUrl = "https://rickandmortyapi.com/api/character/?name=";
+  } else {
+    apiUrl = "https://rickandmortyapi.com/api/character/";
+  }
+  try {
+    const respuesta = await fetch(`${apiUrl}${nombreOId}`);
+    if (!respuesta.ok) {
+      throw new Error("No se encontró el personaje");
+    }
+    const datos = await respuesta.json();
+    if (datos.results) {
+      mostrarPersonaje(datos.results[0]);
+    } else {
+      mostrarPersonaje(datos);
+    }
+  } catch (error) {
+    console.error("Error al obtener el personaje:", error);
+  }
+}
+
+function mostrarPersonaje(datos) {
+  const contenedor = document.getElementById("resultado-busqueda");
+  contenedor.innerHTML = `
+        <h2>${datos.name.toUpperCase()}</h2>
+        <img src="${datos.image}" alt="Imagen de ${datos.name}">
+        <p><strong>Especie:</strong> ${datos.species}</p>
+        <p><strong>Estado:</strong> ${datos.status}</p>
+    `;
+}
+
+const botonPersonaje = document.getElementById("btn-buscar");
+
+if (botonPersonaje) {
+  botonPersonaje.addEventListener("click", function (event) {
+    event.preventDefault();
+    const input = document.getElementById("busqueda-personaje").value.trim().toLowerCase();
+    if (input) {
+      obtenerPersonaje(input);
+    }
+  });
+}
