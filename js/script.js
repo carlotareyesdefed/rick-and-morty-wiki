@@ -166,7 +166,7 @@ if (form) {
   });
 }
 
-async function obtenerPersonaje(nombreOId) {
+async function obtenerPersonaje(nombreOId, tipo) {
   let apiUrl = "";
   if (isNaN(nombreOId)) {
     apiUrl = "https://rickandmortyapi.com/api/character/?name=";
@@ -176,61 +176,68 @@ async function obtenerPersonaje(nombreOId) {
   try {
     const respuesta = await fetch(`${apiUrl}${nombreOId}`);
     if (!respuesta.ok) {
-      throw new Error("No se encontró el personaje");
+      throw new Error("No se ha encontrado ningún personaje con esos datos");
     }
     const datos = await respuesta.json();
+
     if (datos.results) {
-      mostrarPersonaje(datos.results[0]);
+      mostrarPersonaje(datos.results[0], tipo);
     } else {
-      mostrarPersonaje(datos);
+      mostrarPersonaje(datos, tipo);
     }
   } catch (error) {
-    console.error("Error al obtener el personaje:", error);
+    mostrarError("Debes escribir un nombre o un id válido", tipo);
   }
 }
 
-function mostrarPersonaje(datos) {
-  const contenedor = document.getElementById("resultado-busqueda");
-  const contenedorAleatorio = document.getElementById("resultado-aleatorio");
-  if (contenedor) {
-    contenedor.innerHTML = `
-        <h2>${datos.name.toUpperCase()}</h2>
-        <img src="${datos.image}" alt="Imagen de ${datos.name}">
-        <p><strong>Especie:</strong> ${datos.species}</p>
-        <p><strong>Estado:</strong> ${datos.status}</p>
-    `;
+function mostrarPersonaje(datos, tipo) {
+  let contenedor;
+
+  if (tipo === "busqueda") {
+    contenedor = document.getElementById("resultado-busqueda");
   } else {
-    contenedorAleatorio.innerHTML = `
-        <h2>${datos.name.toUpperCase()}</h2>
-        <img src="${datos.image}" alt="Imagen de ${datos.name}">
-        <p><strong>Especie:</strong> ${datos.species}</p>
-        <p><strong>Estado:</strong> ${datos.status}</p>
-    `;
+    contenedor = document.getElementById("resultado-aleatorio");
   }
+
+  contenedor.innerHTML = `
+    <h2>${datos.name}</h2>
+    <img src="${datos.image}" alt="Imagen de ${datos.name}">
+    <p><strong>Especie:</strong> ${datos.species}</p>
+    <p><strong>Estado:</strong> ${datos.status}</p>
+  `;
 }
 
 const botonPersonaje = document.getElementById("btn-buscar");
 
 if (botonPersonaje) {
-  botonPersonaje.addEventListener("click", function (event) {
-    event.preventDefault();
-    const input = document.getElementById("busqueda-personaje").value.trim().toLowerCase();
+  botonPersonaje.addEventListener("click", () => {
+    const input = document.getElementById("busqueda-personaje").value.trim();
+
     if (input) {
-      obtenerPersonaje(input);
-    }
+      obtenerPersonaje(input, "busqueda");
+    } else {
+    mostrarError("El campo está vacío", "busqueda");
+  }
   });
 }
 
 const btnPersonajeAleatorio = document.getElementById("btn-aleatorio");
 
 if (btnPersonajeAleatorio) {
-  btnPersonajeAleatorio.addEventListener("click", function (event) {
-    event.preventDefault();
-   let numeroAleatorio = Math.floor(Math.random() * 826) + 1;
-    if (numeroAleatorio) {
-      obtenerPersonaje(numeroAleatorio);
-    }
+  btnPersonajeAleatorio.addEventListener("click", () => {
+    let numeroAleatorio = Math.floor(Math.random() * 826) + 1;
+    obtenerPersonaje(numeroAleatorio, "aleatorio");
   });
 }
 
+function mostrarError(mensaje, tipo) {
+  let contenedor;
 
+  if (tipo === "busqueda") {
+    contenedor = document.getElementById("error-busqueda");
+  } else {
+    contenedor = document.getElementById("error-aleatorio");
+  }
+
+  contenedor.textContent = mensaje;
+}
