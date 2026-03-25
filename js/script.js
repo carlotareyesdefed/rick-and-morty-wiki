@@ -191,12 +191,22 @@ async function obtenerPersonaje(nombreOId) {
 
 function mostrarPersonaje(datos) {
   const contenedor = document.getElementById("resultado-busqueda");
-  contenedor.innerHTML = `
+  const contenedorAleatorio = document.getElementById("resultado-aleatorio");
+  if (contenedor) {
+    contenedor.innerHTML = `
         <h2>${datos.name.toUpperCase()}</h2>
         <img src="${datos.image}" alt="Imagen de ${datos.name}">
         <p><strong>Especie:</strong> ${datos.species}</p>
         <p><strong>Estado:</strong> ${datos.status}</p>
     `;
+  } else {
+    contenedorAleatorio.innerHTML = `
+        <h2>${datos.name.toUpperCase()}</h2>
+        <img src="${datos.image}" alt="Imagen de ${datos.name}">
+        <p><strong>Especie:</strong> ${datos.species}</p>
+        <p><strong>Estado:</strong> ${datos.status}</p>
+    `;
+  }
 }
 
 const botonPersonaje = document.getElementById("btn-buscar");
@@ -210,3 +220,17 @@ if (botonPersonaje) {
     }
   });
 }
+
+const btnPersonajeAleatorio = document.getElementById("btn-aleatorio");
+
+if (btnPersonajeAleatorio) {
+  btnPersonajeAleatorio.addEventListener("click", function (event) {
+    event.preventDefault();
+   let numeroAleatorio = Math.floor(Math.random() * 826) + 1;
+    if (numeroAleatorio) {
+      obtenerPersonaje(numeroAleatorio);
+    }
+  });
+}
+
+
