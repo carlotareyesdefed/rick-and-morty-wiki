@@ -186,18 +186,23 @@ async function obtenerPersonaje(nombreOId, tipo) {
       mostrarPersonaje(datos, tipo);
     }
   } catch (error) {
-    mostrarError("Debes escribir un nombre o un id válido", tipo);
+    mostrarError("No se ha encontrado ningún personaje", tipo);
   }
 }
 
 function mostrarPersonaje(datos, tipo) {
   let contenedor;
+  let error;
 
   if (tipo === "busqueda") {
     contenedor = document.getElementById("resultado-busqueda");
+    error = document.getElementById("error-busqueda");
   } else {
     contenedor = document.getElementById("resultado-aleatorio");
+    error = document.getElementById("error-aleatorio");
   }
+
+  error.textContent = "";
 
   contenedor.innerHTML = `
     <h2>${datos.name}</h2>
@@ -232,12 +237,16 @@ if (btnPersonajeAleatorio) {
 
 function mostrarError(mensaje, tipo) {
   let contenedor;
+  let error;
 
   if (tipo === "busqueda") {
-    contenedor = document.getElementById("error-busqueda");
+    contenedor = document.getElementById("resultado-busqueda");
+    error = document.getElementById("error-busqueda");
   } else {
-    contenedor = document.getElementById("error-aleatorio");
+    contenedor = document.getElementById("resultado-aleatorio");
+    error = document.getElementById("error-aleatorio");
   }
 
-  contenedor.textContent = mensaje;
+  contenedor.textContent = "";
+  error.textContent = mensaje;
 }
