@@ -167,26 +167,34 @@ if (form) {
 }
 
 async function obtenerPersonaje(nombreOId, tipo) {
-  let apiUrl = "";
-  if (isNaN(nombreOId)) {
-    apiUrl = "https://rickandmortyapi.com/api/character/?name=";
+  if (!nombreOId) {
+    mostrarError("El campo está vacío", tipo);
   } else {
-    apiUrl = "https://rickandmortyapi.com/api/character/";
-  }
-  try {
-    const respuesta = await fetch(`${apiUrl}${nombreOId}`);
-    if (!respuesta.ok) {
-      throw new Error("No se ha encontrado ningún personaje con esos datos");
-    }
-    const datos = await respuesta.json();
-
-    if (datos.results) {
-      mostrarPersonaje(datos.results[0], tipo);
+    let apiUrl = "";
+    if (isNaN(nombreOId)) {
+      apiUrl = "https://rickandmortyapi.com/api/character/?name=";
     } else {
-      mostrarPersonaje(datos, tipo);
+      apiUrl = "https://rickandmortyapi.com/api/character/";
     }
-  } catch (error) {
-    mostrarError("No se ha encontrado ningún personaje", tipo);
+    try {
+      const respuesta = await fetch(`${apiUrl}${nombreOId}`);
+      if (!respuesta.ok) {
+        throw new Error("Personaje no encontrado");
+      }
+      const datos = await respuesta.json();
+
+      if (datos.results) {
+        mostrarPersonaje(datos.results[0], tipo);
+      } else {
+        mostrarPersonaje(datos, tipo);
+      }
+    } catch (error) {
+      if (error.message === "Personaje no encontrado") {
+        mostrarError(error.message, tipo);
+      } else {
+        mostrarError("Error de conexión", tipo);
+      }
+    }
   }
 }
 
@@ -217,12 +225,7 @@ const botonPersonaje = document.getElementById("btn-buscar");
 if (botonPersonaje) {
   botonPersonaje.addEventListener("click", () => {
     const input = document.getElementById("busqueda-personaje").value.trim();
-
-    if (input) {
-      obtenerPersonaje(input, "busqueda");
-    } else {
-    mostrarError("El campo está vacío", "busqueda");
-  }
+    obtenerPersonaje(input, "busqueda");
   });
 }
 
