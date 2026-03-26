@@ -23,22 +23,31 @@
             <a class="site-nav__link" href="sobre_nosotros.html">Sobre Nosotros</a>
         </nav>
     </header>
-    <main>
-        <section class="busqueda">
-            <h2>Buscar personaje por nombre o id</h2>
-            <input type="text" id="busqueda-personaje" placeholder="Escribe un nombre o un id">
-            <button id="btn-buscar">Buscar</button>
+    <main class="container">
+        <section class="page-hero">
+            <h1 class="page-hero__title">Buscar Personajes</h1>
+            <p class="page-hero__subtitle">Encuentra cualquier personaje del multiverso</p>
+        </section>
 
-            <div id="resultado-busqueda"></div>
-            <p id="error-busqueda"></p>
+        <section class="busqueda">
+            <h2 class="about__subtitle">Buscar personaje</h2>
+
+            <div class="busqueda__form">
+                <input type="text" id="busqueda-personaje" placeholder="Nombre o ID">
+                <button class="btn" id="btn-buscar">Buscar</button>
+            </div>
+
+            <div id="resultado-busqueda" class="resultado"></div>
+            <p id="error-busqueda" class="error"></p>
         </section>
 
         <section class="aleatorio">
-            <h2>Personaje aleatorio</h2>
-            <button id="btn-aleatorio">Mostrar personaje aleatorio</button>
+            <h2 class="about__subtitle">Personaje aleatorio</h2>
 
-            <div id="resultado-aleatorio"></div>
-            <p id="error-aleatorio"></p>
+            <button class="btn" id="btn-aleatorio">Mostrar personaje</button>
+
+            <div id="resultado-aleatorio" class="resultado"></div>
+            <p id="error-aleatorio" class="error"></p>
         </section>
     </main>
 
