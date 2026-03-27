@@ -525,6 +525,20 @@ body {
 }
 
 /* =========================
+   BUSCAR PERSONAJES
+   ========================= */
+
+
+
+.busqueda__form input { 
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #00ff99;
+  background: #1b1b1b;
+  color: white;
+}
+
+/* =========================
    FOOTER
    ========================= */
 
