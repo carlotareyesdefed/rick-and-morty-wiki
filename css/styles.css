@@ -329,7 +329,6 @@ body {
   padding: 1.25rem;
   background-color: rgba(199, 205, 219, 0.9);
   border-radius: 0.625rem;
-  box-shadow: 0 0.25rem 0.75rem rgba(0, 0, 0, 0.5);
   font-family: 'Roboto', sans-serif;
   background-image: url('../img/fondo.jpg');
   background-size: cover;
@@ -456,9 +455,6 @@ body {
 
 .team__member {
   width: 250px;
-}
-
-.team__member {
   background: #1b1b1b;
   padding: 1.2rem;
   border-radius: 10px;
@@ -555,7 +551,7 @@ body {
 
 .card--personaje:hover {
   transform: none;
-
+  box-shadow: 0 0 20px rgba(0, 255, 153, 0.4);
 }
 
 #btn-aleatorio {

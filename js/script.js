@@ -1,3 +1,6 @@
+// =========================
+// INTERACTIVIDAD EN INDEX.HTML
+// =========================
 const favButtons = document.querySelectorAll(".fav-btn");
 
 const textoFavsCards = document.createElement("p");
@@ -37,6 +40,9 @@ botonesDetalle.forEach((boton) => {
   });
 });
 
+// =========================
+// INTERACTIVIDAD EN DETALLE.HTML
+// =========================
 const elementos = [
   {
     id: "1",
@@ -158,6 +164,9 @@ if (botonFicha) {
   });
 }
 
+// =========================
+// INTERACTIVIDAD EN CONTRIBUIR.HTML
+// =========================
 const form = document.getElementById("miFormulario");
 
 if (form) {
@@ -166,6 +175,9 @@ if (form) {
   });
 }
 
+// =========================
+// INTERACTIVIDAD EN BUSCAR_PERSONAJE.HTML 
+// =========================
 async function obtenerPersonaje(nombreOId, tipo) {
   if (!nombreOId) {
     mostrarError("El campo está vacío", tipo);
