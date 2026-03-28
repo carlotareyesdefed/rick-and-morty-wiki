@@ -213,10 +213,15 @@ function mostrarPersonaje(datos, tipo) {
   error.textContent = "";
 
   contenedor.innerHTML = `
-    <h2>${datos.name}</h2>
-    <img src="${datos.image}" alt="Imagen de ${datos.name}">
-    <p><strong>Especie:</strong> ${datos.species}</p>
-    <p><strong>Estado:</strong> ${datos.status}</p>
+   <div class="card card--personaje">
+   <img class="card__img" src="${datos.image}" alt="${datos.name}">
+    
+    <div class="card__body">
+      <h2 class="card__title">${datos.name}</h2>
+      <p class="card__meta"><strong>Especie:</strong> ${datos.species}</p>
+      <p class="card__meta"><strong>Estado:</strong> ${datos.status}</p>
+    </div>
+  </div>
   `;
 }
 
