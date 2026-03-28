@@ -530,13 +530,13 @@ body {
 
 .busqueda-wrapper {
   display: flex;
-  
   justify-content: space-around;
 }
 
 .busqueda__form {
   display: flex;
   gap: 10px;
+  margin-bottom: 2rem;
 }
 
 .busqueda__form input {
@@ -555,7 +555,30 @@ body {
 
 .card--personaje:hover {
   transform: none;
-  
+
+}
+
+#btn-aleatorio {
+  margin-bottom: 2rem;
+}
+
+.error {
+  padding: 12px;
+  color: #ff4d4d;
+  background: #1b1b1b;
+
+  border: 1px solid #ff4d4d;
+  border-radius: 8px;
+
+  text-align: center;
+  font-weight: 600;
+
+  box-shadow: 0 0 10px rgba(255, 77, 77, 0.5);
+  text-shadow: 0 0 5px rgba(255, 77, 77, 0.6);
+}
+
+.error:empty {
+  display: none;
 }
 
 /* =========================
