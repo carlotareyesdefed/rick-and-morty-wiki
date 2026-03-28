@@ -543,6 +543,11 @@ body {
   color: white;
 }
 
+.busqueda__form input:focus {
+  outline: none;
+  box-shadow: 0 0 8px rgba(0, 255, 153, 0.5);
+}
+
 .card--personaje .card__img {
   height: auto;
   max-height: 250px;
